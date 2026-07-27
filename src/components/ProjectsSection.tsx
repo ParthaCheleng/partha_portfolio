@@ -72,7 +72,7 @@ const PROJECT_DATA: Record<string, any> = {
     liveUrl: "https://digital-hero-three.vercel.app/",
     githubUrl: "https://github.com/ParthaCheleng", 
     text: "A comprehensive lead management system built to streamline customer acquisition and tracking, featuring an intuitive dashboard and real-time data handling.",
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&h=2000&auto=format&fit=crop",
+    image: "/leadFlow.jpeg",
     tags: ["React", "Full Stack", "CRM"],
     architecture: "A robust full-stack architecture designed for efficient data handling and real-time CRM updates.",
     challenges: "Developing scalable data models to handle large volumes of lead interactions without compromising frontend performance."
