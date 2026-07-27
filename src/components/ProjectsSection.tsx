@@ -13,8 +13,7 @@ const fileTreeData: FileNode[] = [
         name: "full-stack-web",
         type: "folder",
         children: [
-          { name: "traffic_simulator.tsx", type: "file", extension: "tsx" },
-          { name: "marine_tracker.tsx", type: "file", extension: "tsx" },
+          { name: "leadflow.tsx", type: "file", extension: "tsx" },
         ],
       },
       {
@@ -68,25 +67,15 @@ const PROJECT_DATA: Record<string, any> = {
     architecture: "Focused on high accessibility standards, using semantic HTML, ARIA labels, and a highly legible typography system.",
     challenges: "Balancing a calming, professional aesthetic with clear call-to-actions without feeling overly corporate."
   },
-  "traffic_simulator.tsx": {
-    title: "Traffic Simulator",
-    liveUrl: "https://traffic-wizard.vercel.app/",
-    githubUrl: "https://github.com/ParthaCheleng/traffic_wizard", 
-    text: "A decoupled client-server architecture utilizing continuous WebSocket streaming and advanced geospatial processing for real-time map synchronization.",
-    image: "/traffic.jpeg",
-    tags: ["Next.js", "Node.js", "WebSockets", "MapLibre"],
-    architecture: "A decoupled client-server architecture utilizing continuous WebSocket streaming and advanced geospatial processing for real-time map synchronization.",
-    challenges: "Optimizing complex state updates and geospatial calculations (like point-in-polygon collision detection) to prevent UI thread blocking and browser freezing."
-  },
-  "marine_tracker.tsx": {
-    title: "Marine Tracker",
-    liveUrl: "https://marine-tracker-kappa.vercel.app/",
-    githubUrl: "https://github.com/ParthaCheleng/marine-tracker", 
-    text: "An interactive, high-performance tracking dashboard built to visualize real-world marine megafauna telemetry and conservation data.",
-    image: "/maine.jpeg",
-    tags: ["Next.js", "Supabase (PostgreSQL)", "MapLibre GL", "GeoJSON / Turf.js", "Data Visualization", "Tailwind CSS", "TypeScript"],
-    architecture: "A Next.js full-stack app featuring MapLibre GL for cinematic geospatial rendering. A Node.js ingestion engine normalizes massive telemetry datasets into Supabase (PostgreSQL). The UI includes a premium glassmorphic design, dynamic charts (Recharts), and a custom time-series playback engine for animating animal movements.",
-    challenges: "Rendering over 130,000+ geographical data points smoothly without UI lag. We solved this by migrating to a Supabase spatial database, algorithmically smoothing GPS tracks with Turf.js Bezier splines to reduce vector density, and heavily memoizing the React render cycle for 60fps cinematic map playback."
+  "leadflow.tsx": {
+    title: "LeadFlow - Lead Management",
+    liveUrl: "https://digital-hero-three.vercel.app/",
+    githubUrl: "https://github.com/ParthaCheleng", 
+    text: "A comprehensive lead management system built to streamline customer acquisition and tracking, featuring an intuitive dashboard and real-time data handling.",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&h=2000&auto=format&fit=crop",
+    tags: ["React", "Full Stack", "CRM"],
+    architecture: "A robust full-stack architecture designed for efficient data handling and real-time CRM updates.",
+    challenges: "Developing scalable data models to handle large volumes of lead interactions without compromising frontend performance."
   },
   "global_plus.tsx": {
     title: "Global Pulse",
