@@ -73,9 +73,9 @@ const PROJECT_DATA: Record<string, any> = {
     githubUrl: "https://github.com/ParthaCheleng", 
     text: "A comprehensive lead management system built to streamline customer acquisition and tracking, featuring an intuitive dashboard and real-time data handling.",
     image: "/leadFlow.jpeg",
-    tags: ["React", "Full Stack", "CRM"],
-    architecture: "A robust full-stack architecture designed for efficient data handling and real-time CRM updates.",
-    challenges: "Developing scalable data models to handle large volumes of lead interactions without compromising frontend performance."
+    tags: ["Next.js 16", "TypeScript", "Supabase", "Tailwind CSS", "Playwright E2E", "RBAC Security"],
+    architecture: "A high-performance, full-stack Next.js (App Router) application leveraging Supabase for secure authentication and PostgreSQL database management. Features include a stark, minimalist high-contrast UI built with Tailwind CSS, advanced Role-Based Access Control (RBAC) enforced via Row Level Security (RLS), and a seamless public-facing lead capture pipeline.",
+    challenges: "Architecting a highly secure data-access layer by migrating legacy client-side database calls to authenticated server-side API routes, effectively mitigating SQL injection risks. Additionally, implementing complex PostgreSQL Row Level Security (RLS) policies to enforce strict, role-based visibility rules without degrading server-side rendering performance."
   },
   "global_plus.tsx": {
     title: "Global Pulse",
